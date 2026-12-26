@@ -1,0 +1,93 @@
+export type Dict = Record<string, string>;
+export type Rate = { n: number; d: number };
+type Target = { target: string; trace: string[] };
+export type Ticket = {
+  id: number;
+  subject: string;
+  body: string;
+  created_at: string;
+  channel: string;
+  customer_tier: string;
+  source: string;
+  findings: Record<string, number>;
+  language: string;
+  intent: string;
+  urgency: string;
+  confidence: number;
+  signals: string[];
+  sentiment: string;
+  triggers: string[];
+  rules: string[];
+  queue: string;
+  state: string;
+  parent: number | null;
+  similarity: number;
+  sla: { window: number; policy: string; first: Target; resolution: Target };
+  draft_status: string | null;
+  no_draft: string;
+  draft: null | { text: string; ids: string[] };
+  corrected?: boolean;
+};
+type Run = {
+  cost: number | null;
+  count: number;
+  metrics: Record<string, Rate>;
+  classes: Record<string, { precision: Rate; recall: Rate }>;
+  matrix: Record<string, Record<string, number>>;
+  calibration: Record<string, Rate>;
+  gates: Record<string, boolean>;
+};
+export type Config = {
+  intents: Dict;
+  urgency: Dict;
+  tone: Dict;
+  queues: string[];
+  triggers: Dict;
+  reasons: string[];
+  versions: Dict;
+  passages: {
+    title: string;
+    id: string;
+    body: string;
+    intent: string;
+    status: string;
+    citation: string;
+    review_by: string;
+  }[];
+  rules: Dict;
+  holidays: Dict;
+  policies: {
+    id: string;
+    queue: string;
+    urgency: string;
+    first: number;
+    resolution: number;
+    effective_from: string;
+    version: string;
+  }[];
+};
+export type HistoryRow = {
+  rows: number;
+  added: number;
+  skipped: number;
+  errors: { row: number; reason: string }[];
+  date: string;
+};
+export type Store = {
+  now: string;
+  tickets: Ticket[];
+  writer?: boolean;
+  config: Config;
+  confirmed: Record<string, number[]>;
+  metrics: {
+    total: number;
+    runs: Record<string, Run>;
+    redactions: Record<string, number>;
+    injections: number;
+    acceptance: Rate;
+    abstention: Rate;
+    overrides: Record<string, Rate>;
+  };
+  history: HistoryRow[];
+};
+export type Preview = HistoryRow & { valid: number; preview: Ticket[] };

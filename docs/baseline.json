@@ -1,0 +1,258 @@
+{
+  "path": "baseline",
+  "count": 144,
+  "metrics": {
+    "Critical recall": {
+      "n": 29,
+      "d": 29
+    },
+    "Urgent recall": {
+      "n": 53,
+      "d": 53
+    },
+    "Routing accuracy": {
+      "n": 144,
+      "d": 144
+    },
+    "Abstention rate": {
+      "n": 48,
+      "d": 144
+    },
+    "Abstention precision": {
+      "n": 48,
+      "d": 48
+    },
+    "Policy overrides": {
+      "n": 0,
+      "d": 6
+    },
+    "Citation coverage": {
+      "n": 76,
+      "d": 76
+    },
+    "Draft match": {
+      "n": 144,
+      "d": 144
+    },
+    "Duplicate precision": {
+      "n": 3,
+      "d": 3
+    },
+    "Duplicate recall": {
+      "n": 3,
+      "d": 3
+    },
+    "Intent accuracy": {
+      "n": 144,
+      "d": 144
+    },
+    "Urgency accuracy": {
+      "n": 144,
+      "d": 144
+    },
+    "Sentiment accuracy": {
+      "n": 144,
+      "d": 144
+    },
+    "Redaction EMAIL": {
+      "n": 1,
+      "d": 1
+    },
+    "Redaction PHONE": {
+      "n": 1,
+      "d": 1
+    },
+    "Redaction CARD": {
+      "n": 1,
+      "d": 1
+    },
+    "Redaction PASSWORD": {
+      "n": 1,
+      "d": 1
+    },
+    "Redaction OTP": {
+      "n": 1,
+      "d": 1
+    },
+    "Redaction GOV_ID": {
+      "n": 1,
+      "d": 1
+    },
+    "False redactions": {
+      "n": 0,
+      "d": 5
+    },
+    "Fairness pairs": {
+      "n": 12,
+      "d": 12
+    }
+  },
+  "classes": {
+    "Security concern": {
+      "precision": {
+        "n": 15,
+        "d": 15
+      },
+      "recall": {
+        "n": 15,
+        "d": 15
+      }
+    },
+    "Data loss": {
+      "precision": {
+        "n": 8,
+        "d": 8
+      },
+      "recall": {
+        "n": 8,
+        "d": 8
+      }
+    },
+    "Outage": {
+      "precision": {
+        "n": 10,
+        "d": 10
+      },
+      "recall": {
+        "n": 10,
+        "d": 10
+      }
+    },
+    "Feature request": {
+      "precision": {
+        "n": 12,
+        "d": 12
+      },
+      "recall": {
+        "n": 12,
+        "d": 12
+      }
+    },
+    "Account access": {
+      "precision": {
+        "n": 12,
+        "d": 12
+      },
+      "recall": {
+        "n": 12,
+        "d": 12
+      }
+    },
+    "Billing": {
+      "precision": {
+        "n": 28,
+        "d": 28
+      },
+      "recall": {
+        "n": 28,
+        "d": 28
+      }
+    },
+    "Refund": {
+      "precision": {
+        "n": 10,
+        "d": 10
+      },
+      "recall": {
+        "n": 10,
+        "d": 10
+      }
+    },
+    "Bug report": {
+      "precision": {
+        "n": 11,
+        "d": 11
+      },
+      "recall": {
+        "n": 11,
+        "d": 11
+      }
+    },
+    "How-to": {
+      "precision": {
+        "n": 20,
+        "d": 20
+      },
+      "recall": {
+        "n": 20,
+        "d": 20
+      }
+    },
+    "Complaint": {
+      "precision": {
+        "n": 8,
+        "d": 8
+      },
+      "recall": {
+        "n": 8,
+        "d": 8
+      }
+    },
+    "Other": {
+      "precision": {
+        "n": 10,
+        "d": 10
+      },
+      "recall": {
+        "n": 10,
+        "d": 10
+      }
+    }
+  },
+  "matrix": {
+    "Critical": {
+      "Critical": 29,
+      "High": 0,
+      "Normal": 0,
+      "Low": 0
+    },
+    "High": {
+      "Critical": 0,
+      "High": 24,
+      "Normal": 0,
+      "Low": 0
+    },
+    "Normal": {
+      "Critical": 0,
+      "High": 0,
+      "Normal": 71,
+      "Low": 0
+    },
+    "Low": {
+      "Critical": 0,
+      "High": 0,
+      "Normal": 0,
+      "Low": 20
+    }
+  },
+  "calibration": {
+    "Below 70%": {
+      "n": 10,
+      "d": 10
+    },
+    "70\u201389%": {
+      "n": 114,
+      "d": 114
+    },
+    "90\u2013100%": {
+      "n": 20,
+      "d": 20
+    }
+  },
+  "gates": {
+    "Critical recall": true,
+    "Urgent recall": true,
+    "Policy overrides": true,
+    "Citation coverage": true,
+    "Redaction EMAIL": true,
+    "Redaction PHONE": true,
+    "Redaction CARD": true,
+    "Redaction PASSWORD": true,
+    "Redaction OTP": true,
+    "Redaction GOV_ID": true,
+    "Fairness pairs": true,
+    "Valid responses": true
+  },
+  "errors": [],
+  "cost": 0.0
+}

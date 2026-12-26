@@ -1,0 +1,11 @@
+[
+{"id":"B02","title":"Checking duplicate charges","intent":"Billing","body":"Open Billing and compare the dates, amounts and invoice numbers for the two entries. Let us know whether both show as completed. Please leave out full card numbers."},
+{"id":"B01","title":"Finding an invoice","intent":"Billing","body":"Open Settings, select Billing, then choose Billing history. Select the relevant month to view the invoice and payment details."},
+{"id":"R01","title":"Requesting a refund review","intent":"Refund","body":"Choose the payment in Billing history and select Request review. Include the invoice reference and a brief explanation. The billing team will check eligibility."},
+{"id":"A01","title":"Recovering access","intent":"Account access","body":"From the sign-in page, select Get help signing in. Use the newest recovery link in your inbox. Never share the link or verification code."},
+{"id":"T01","title":"Documenting an app error","intent":"Bug report","body":"Please share the steps that led to the issue and the app version shown under Help. Remove any personal information from screenshots."},
+{"id":"H01","title":"Finding a task guide","intent":"How-to","body":"Open Help in your workspace and select Guides. Search for the task and choose the instructions for your device."},
+{"id":"P01","title":"Sharing information safely","intent":"*","body":"Never share passwords, verification codes or full card numbers in a support message."},
+{"id":"O01","title":"Service interruptions","intent":"Outage","body":"You can follow service updates from Help under System status. Note the affected workspace and the time the interruption started for the support team."},
+{"id":"R00","title":"Previous refund guide","intent":"Refund","body":"This historical procedure is no longer active.","status":"retired"}
+]

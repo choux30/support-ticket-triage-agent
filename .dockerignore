@@ -1,0 +1,10 @@
+.git
+.env*
+**/__pycache__
+**/.venv
+**/.*_cache
+**/node_modules
+**/test-results
+**/dist
+**/seed.json
+docs/
