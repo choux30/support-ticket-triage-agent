@@ -2,6 +2,8 @@ Dispatch is a triage and drafting aid built on synthetic tickets. It never sends
 
 # Dispatch | Support ticket triage
 
+**[Live demo](https://dispatch.kaseymerschoff.com/)** · Offline replay of saved synthetic results; the full service runs locally.
+
 A customer calmly reports that their recovery address changed without permission. Another demands a refund in all caps. At 15:00 UTC on December 23, 2026, the first ticket has six minutes left for a response. The second is due the following morning. In this replay, they rank **first and thirteenth** among 33 grouped queue items.
 
 [Open the queue screenshot](docs/queue.png) · [Routing trace](docs/routing.png) · [Cited draft](docs/draft.png) · [Phone layout](docs/mobile.png)
